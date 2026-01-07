@@ -1,0 +1,18 @@
+# Wayne's Framework - Dependencies
+# Install with: pip install -r requirements.txt
+
+# Core Dependencies
+sqlalchemy>=2.0.0
+requests>=2.28.0
+
+# Browser Automation (optional - install if using browser features)
+undetected-chromedriver>=3.5.0
+selenium>=4.10.0
+
+# Development Dependencies (optional)
+# pytest>=7.0.0
+# pytest-cov>=4.0.0
+# black>=23.0.0
+# ruff>=0.1.0
+# mypy>=1.0.0
+
