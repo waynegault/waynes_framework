@@ -380,7 +380,7 @@ def run_my_tests():
 |  |  | - Action registry with menu system |
 |  |  | - Adaptive rate limiter |
 |  |  | - Comprehensive error handling with circuit breakers |
-|  |  | - Testing infrastructure |
+|  |  | - Testing infrastructure with 64 comprehensive tests |
 |  |  | - Example actions demonstrating framework usage |
 |  |  | - Package structure with __init__.py files |
 |  |  | - Configuration schema and .env.example |
